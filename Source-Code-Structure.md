@@ -1,0 +1,1 @@
+SurfScape is built using the SSG (static site generator) [Eleventy](https://www.11ty.dev/), and so it's expected you have some experience with the framework but also basic knowledge of HTML, CSS, JS, JSON, and the Markdown syntax.
